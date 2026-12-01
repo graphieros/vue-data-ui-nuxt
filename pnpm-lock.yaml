@@ -167,8 +167,8 @@ importers:
   .:
     dependencies:
       vue-data-ui:
-        specifier: ^3.29.7
-        version: 3.29.7(vue@3.5.46)
+        specifier: ^3.29.8
+        version: 3.29.8(vue@3.5.46)
     devDependencies:
       '@nuxt/devtools':
         specifier: ^4.2.0
@@ -3219,8 +3219,8 @@ packages:
   vue-component-type-helpers@3.3.14:
     resolution: {integrity: sha512-Pq3+OnbCiPCHk0R7KSZrx+j/XXaUn2kSQ1epxq60w8CPbByLjC1EJgV51n4WY851sTXUVzsNMuitywdkdVyKjA==}
 
-  vue-data-ui@3.29.7:
-    resolution: {integrity: sha512-o+HA1c3Zg15KOz/EhJ0Wd3kxFsJwSxrBTBuB3eFXneLsioE9fv0q7L+DnAUtgCkhzDUa+tokgRr5UeuEcaf8Xw==}
+  vue-data-ui@3.29.8:
+    resolution: {integrity: sha512-i/cSRqtHTn7b+F+gPzZeqb7W0p/3grrU/gTnu9IBysRG6Q8JSoRtSkoJWkNGb0Z+EY9mAqnaEnti3oMozr3jJQ==}
     peerDependencies:
       jspdf: '>=3.0.1'
       vue: '>=3.3.0'
@@ -6629,7 +6629,7 @@ snapshots:
 
   vue-component-type-helpers@3.3.14: {}
 
-  vue-data-ui@3.29.7(vue@3.5.46):
+  vue-data-ui@3.29.8(vue@3.5.46):
     dependencies:
       vue: 3.5.46
 
