@@ -12,12 +12,12 @@
     "upgrade": "node upgrade.cjs"
   },
   "devDependencies": {
-    "@nuxt/devtools": "^4.3.0",
+    "@nuxt/devtools": "^4.4.0",
     "nuxt": "^4.7.1",
-    "vue": "^3.5.47",
-    "vue-router": "^5.7.1"
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.6"
   },
   "dependencies": {
-    "vue-data-ui": "^3.29.11"
+    "vue-data-ui": "^3.29.12"
   }
 }
